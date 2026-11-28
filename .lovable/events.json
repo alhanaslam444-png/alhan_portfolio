@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "events": {
+    "project.contact_email_clicked": {
+      "event_schema_version": 1,
+      "description": "A visitor submitted a valid EmailJS contact message or clicked Muhammad Alhan's email link; this event does not confirm delivery.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "source": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "source"
+        ],
+        "type": "object"
+      }
+    },
+    "project.project_link_clicked": {
+      "event_schema_version": 1,
+      "description": "A visitor opened a project's Live Demo or GitHub link from the Projects section.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "link_label": {
+            "type": "string"
+          },
+          "project_name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "project_name",
+          "link_label"
+        ],
+        "type": "object"
+      }
+    }
+  }
+}
