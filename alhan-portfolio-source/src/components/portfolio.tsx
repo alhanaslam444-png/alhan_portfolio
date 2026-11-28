@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { ArrowDown, ArrowDownToLine, ArrowRight, ArrowUpRight, Braces, Code2, Github, Linkedin, MapPin, Menu, Monitor, Sparkles, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { portfolio } from "@/lib/portfolio";
-import portraitPhoto from "@/assets/alhan-portrait.jpg.asset.json";
+const portraitPhoto = "/alhan-portrait.jpg";
 
 export const navigation = [
   { id: "home", label: "Home" },
